@@ -4,7 +4,8 @@ using System.Text;
 
 namespace CardTask
 {
-    internal class Bank
+    internal enum Bank
     {
+        ABB, Kapital, Leo
     }
 }

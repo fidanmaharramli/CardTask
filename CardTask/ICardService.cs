@@ -4,7 +4,10 @@ using System.Text;
 
 namespace CardTask
 {
-    internal class ICardService
+    internal interface ICardService
     {
+        void AddCard(Card card);
+
+        Card SearchCard(string cardNumber);
     }
 }
